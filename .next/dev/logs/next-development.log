@@ -1,0 +1,7 @@
+[00:00:02.894] Server  LOG      ✓ Ready in 1976ms
+[00:00:25.544] Server  LOG      ○ Compiling / ...
+[00:00:27.851] Server  WARN    Image with src "/images/profile-headshot.png" is using quality "95" which is not configured in images.qualities [75]. Please update your config to [75, 95].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
+[00:00:28.437] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:28.708] Browser WARN    Image with src "/images/profile-headshot.png" is using quality "95" which is not configured in images.qualities [75]. Please update your config to [75, 95].
+Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
