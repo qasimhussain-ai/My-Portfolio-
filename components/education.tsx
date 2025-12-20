@@ -56,16 +56,27 @@ export default function Education() {
             engineering, and artificial intelligence.
           </p>
 
-          {/* Certificate Button */}
-          <a
-            href="/certificate.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-3 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-lg font-medium text-sm hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500/40"
-          >
-            <FileText className="w-4 h-4" />
-            View Certificates
-          </a>
+          {/* Certificates Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <a
+              href="/certificate.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-3 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-lg font-medium text-sm hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500/40"
+            >
+              <FileText className="w-4 h-4" />
+              View Certificate
+            </a>
+            <a
+              href="/codealpha-certificate.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-3 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-lg font-medium text-sm hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-blue-500/40"
+            >
+              <FileText className="w-4 h-4" />
+              CodeAlpha Certificate
+            </a>
+          </div>
         </div>
       </div>
     </section>
